@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Treino</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/variaveis.css">
+    <link rel="shortcut icon" href="img/icons8-home-workout-96.png" type="image/x-icon">
+</head>
+<body>
+    <!-- TOPO -->
+    <header class="topo">
+        <h1>Treinamento Físico</h1>
+        <p>Organize seus exercícios e controle o tempo de descanso</p>
+    </header>
+    <main class="container">
+
+    <!-- GRID PRINCIPAL -->
+    <section class="painel">
+
+        <!-- FORM -->
+        <div class="card form-card">
+
+            <h2>Adicionar Exercício</h2>
+
+            <div class="inputs">
+
+                <div class="campo">
+                    <label>Exercício</label>
+                    <input type="text" id="exercicio" placeholder="Ex: Supino">
+                </div>
+
+                <div class="campo">
+                    <label>Série</label>
+                    <input type="number" id="series" placeholder="Ex: 3">
+                </div>
+
+                <div class="campo">
+                    <label>Repetições</label>
+                    <input type="number" id="reps" placeholder="Ex: 12">
+                </div>
+
+            </div>
+
+            <button class="btn-add" id="addExercicio">
+                + Adicionar Exercício
+            </button>
+
+        </div>
+
+        <!-- CRONOMETRO -->
+        <div class="cronometro-card">
+
+            <h2>Cronômetro de Descanso</h2>
+
+            <label>Tempo de Descanso (segundos)</label>
+            <input type="number" id="tempoDescanso" placeholder="Ex: 60" value="60">
+
+            <div class="timer">01:00</div>
+
+            <div class="progress-bar-container">
+                <div class="progress-bar"></div>
+            </div>
+
+            <div class="cron-botoes">
+                <button class="start">▶ Iniciar</button>
+                <button class="reset">↻</button>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- EXERCICIOS -->
+    <section class="lista">
+
+        <h2>Exercícios do Treino e Repetições</h2>
+        
+        <p>Use o formulário acima para adicionar seus exercícios</p>
+        <div class="cards-exercicios">
+
+            
+        </div>
+
+    </section>
+
+</main>
+    <footer>
+        <p>Copyright &copy; 2026 - Victor Manoel</p>
+    </footer>
+    
+    <script src="js/interacao.js"></script>
+</body>
+</html>
